@@ -76,3 +76,67 @@ Machine learning system for detecting malicious nodes in Vehicular Ad-Hoc Networ
 - Confusion Matrix analysis
 
 ## 📁 Project Structure
+vanet-ml-detection/
+│
+├── data/
+│   └── vanet_malicious_nodes.csv
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_model_training.ipynb
+│   └── 03_model_evaluation.ipynb
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── model.py
+│   └── visualization.py
+│
+├── results/
+│   ├── confusion_matrix.png
+│   ├── roc_curve.png
+│   └── feature_importance.png
+│
+├── requirements.txt
+└── README.md
+
+## 🚀 Installation & Usage
+
+```bash
+# Clone the repository
+git clone https://github.com/Bharaneswarreddy/vanet-ml-detection.git
+cd vanet-ml-detection
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run Jupyter Notebook
+jupyter notebook
+```
+
+## 📈 Future Improvements
+
+- [ ] Implement deep learning approaches (LSTM, CNN)
+- [ ] Real-time detection system
+- [ ] Expand dataset with more attack scenarios
+- [ ] Deploy as web API for practical use
+
+## 🎓 Academic Context
+
+**Course:** Vehicular Networks (CNT 6528)  
+**Institution:** Florida Atlantic University  
+**Semester:** Fall 2024  
+**Grade:** A-
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 👤 Author
+
+**Bharaneswar Reddy Gundra**
+- LinkedIn: [bharaneswarreddygundra](https://linkedin.com/in/bharaneswarreddygundra)
+- Email: bharaneswarreddygundra@gmail.com
+
+---
+
+⭐ If you found this project helpful, please consider giving it a star!
